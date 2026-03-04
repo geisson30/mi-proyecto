@@ -1,0 +1,69 @@
+cd C:\Users\ediso\Documents\NetBeansProjects\matriz5x5; "JAVA_HOME=C:\\Program Files\\Java\\jdk-25" cmd /c "\"C:\\Program Files\\netbeans\\java\\maven\\bin\\mvn.cmd\" -Dexec.vmArgs= \"-Dexec.args=${exec.vmArgs} -classpath %classpath ${exec.mainClass} ${exec.appArgs}\" -Dexec.appArgs= -Dexec.mainClass=com.mycompany.matriz5x5.Matriz5x5 \"-Dexec.executable=C:\\Program Files\\Java\\jdk-25\\bin\\java.exe\" \"-Dmaven.ext.class.path=C:\\Program Files\\netbeans\\java\\maven-nblib\\netbeans-eventspy.jar\" --no-transfer-progress process-classes org.codehaus.mojo:exec-maven-plugin:3.5.1:exec"
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Program%20Files/netbeans/java/maven/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+Scanning for projects...
+
+----------------------< com.mycompany:matriz5x5 >-----------------------
+Building matriz5x5 1.0-SNAPSHOT
+  from pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- resources:3.3.1:resources (default-resources) @ matriz5x5 ---
+skip non existing resourceDirectory C:\Users\ediso\Documents\NetBeansProjects\matriz5x5\src\main\resources
+
+--- compiler:3.13.0:compile (default-compile) @ matriz5x5 ---
+Nothing to compile - all classes are up to date.
+
+--- exec:3.5.1:exec (default-cli) @ matriz5x5 ---
+ ingrese el valor para la  posicion [0][0];
+1
+ ingrese el valor para la  posicion [0][1];
+2
+ ingrese el valor para la  posicion [0][2];
+3
+ ingrese el valor para la  posicion [0][3];
+
+4
+ ingrese el valor para la  posicion [0][4];
+5
+ ingrese el valor para la  posicion [1][0];
+6
+ ingrese el valor para la  posicion [1][1];
+7
+ ingrese el valor para la  posicion [1][2];
+8
+ ingrese el valor para la  posicion [1][3];
+9
+ ingrese el valor para la  posicion [1][4];
+0
+ ingrese el valor para la  posicion [2][0];
+1
+ ingrese el valor para la  posicion [2][1];
+2
+ ingrese el valor para la  posicion [2][2];
+3
+ ingrese el valor para la  posicion [2][3];
+4
+ ingrese el valor para la  posicion [2][4];
+5
+ ingrese el valor para la  posicion [3][0];
+6
+ ingrese el valor para la  posicion [3][1];
+7
+ ingrese el valor para la  posicion [3][2];
+8
+ ingrese el valor para la  posicion [3][3];
+9
+ ingrese el valor para la  posicion [3][4];
+0
+ ingrese el valor para la  posicion [4][0];
+1
+ ingrese el valor para la  posicion [4][1];
+2
+ ingrese el valor para la  posicion [4][2];
+3
+ ingrese el valor para la  posicion [4][3];
+4
+ ingrese el valor para la  posicion [4][4];
